@@ -1,4 +1,5 @@
 # Zásady ochrany osobních údajů pro aplikaci Wheelz
+
 Poslední aktualizace: 29. dubna 2026
 
 Studio Greedy Goblin („my“, „nás“ nebo „naše“) se zavazuje chránit soukromí dětí a všech uživatelů naší mobilní hry Wheelz.
